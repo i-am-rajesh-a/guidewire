@@ -1,0 +1,6 @@
+{
+  "name": "Guidewire AI Document Automation Strategy & Architecture Studio",
+  "description": "Implementation strategy, architecture blueprints, role-based workflows, and de-risking roadmaps for integrating 8 AI document automation modules with Guidewire PolicyCenter under limited environment access constraints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
